@@ -1,4 +1,8 @@
-Welcome to the Savieo-Portfolio-Repo wiki!
 
 
-Hi. I'm Savieo Sebastian
+
+Hi.
+
+I'm Savieo Sebastian
+
+Welcome to the Repo wiki!
